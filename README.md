@@ -101,7 +101,7 @@ LLM-Analysis-TDS-Project-2/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/Samsul-Habib/TDS-project-2.git
+git clone https://github.com/Samsul-Habib/TDS-project-2-final.git
 cd TDS-project-2
 ```
 
